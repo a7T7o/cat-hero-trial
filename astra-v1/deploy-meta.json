@@ -1,9 +1,7 @@
 {
-  "purpose": "GitHub Pages 静态部署；只存运行文件，换包=替换后推送",
   "path": "/astra-v1/",
   "product": "猫咪英雄·纸牌试炼（Astra V1）",
   "sourceVersion": "b8835836033bf1cdd9ed (normal39)",
-  "sourceDir": "D:/000_mhy/猫咪英雄/Astra/V1/dist",
   "files": {
     "assets/bell-courtyard-BsCi0nHt.svg": {
       "bytes": 5414,
@@ -44,6 +42,5 @@
   },
   "totalBytes": 143977,
   "deployedAt": "2026-12-23T01:44:54+08:00",
-  "publicUrl": "https://a7t7o.github.io/cat-hero-trial/astra-v1/",
-  "scopeNote": "部署只验证静态托管流程，不代表该候选规则/数值/体验验收通过"
+  "publicUrl": "https://a7t7o.github.io/cat-hero-trial/astra-v1/"
 }

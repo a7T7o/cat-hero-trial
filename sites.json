@@ -4,21 +4,19 @@
       "path": "/astra-v1/",
       "url": "https://a7t7o.github.io/cat-hero-trial/astra-v1/",
       "product": "猫咪英雄·纸牌试炼（Astra V1）",
-      "version": "b8835836033bf1cdd9ed (normal39)",
-      "files": 9,
-      "totalBytes": 143977,
+      "version": "b8835836033bf1cdd9ed",
       "deployedAt": "2026-12-23T01:44:54+08:00",
-      "sourceDir": "D:/000_mhy/猫咪英雄/Astra/V1/dist"
+      "files": 9,
+      "totalBytes": 143977
     },
     "__root__": {
       "path": "/",
       "url": "https://a7t7o.github.io/cat-hero-trial/",
       "product": "猫咪英雄·九命炉试炼（DS）",
-      "version": "2.3.0 (v2.3.0-1.0.1-final-b5846198)",
-      "files": 4,
-      "totalBytes": 254699,
+      "version": "2.3.0",
       "deployedAt": "2026-12-23T01:17:00+08:00",
-      "sourceDir": "D:/000_mhy/猫咪英雄/DS/V1/dist"
+      "files": 4,
+      "totalBytes": 254699
     }
   }
 }
