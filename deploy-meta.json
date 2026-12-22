@@ -1,10 +1,8 @@
 {
   "purpose": "GitHub Pages 静态部署仓库；只存某一次候选的运行文件，换包=替换后推送",
-  "product": "猫咪英雄·九命炉试炼（DS 线）",
-  "sourceVersion": "2.3.0",
-  "sourceBuildStamp": "v2.3.0-1.0.1-final-b5846198",
+  "product": "猫咪英雄·九命炉试炼（DS）",
+  "sourceVersion": "2.3.0 (v2.3.0-1.0.1-final-b5846198)",
   "sourceDir": "D:/000_mhy/猫咪英雄/DS/V1/dist",
-  "sourceDistManifestSha256": "b7cb632c4b1596eb724c8cf3fef4645c616e6f232662f9caaf4da7e0159006c7",
   "files": {
     "assets/index-BWy1_fQA.css": {
       "bytes": 87022,
@@ -23,7 +21,8 @@
       "sha256": "d64b2928e319ea33475a20f4411525b1da71d130a1e5b51eaca195c8c94b26ab"
     }
   },
-  "deployedAt": "2026-12-23",
+  "totalBytes": 254699,
+  "deployedAt": "2026-12-23T01:17:00+08:00",
   "publicUrl": "https://a7t7o.github.io/cat-hero-trial/",
   "scopeNote": "部署只验证静态托管流程，不代表该候选规则/数值/体验验收通过"
 }
