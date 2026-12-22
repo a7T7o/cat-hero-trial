@@ -1,0 +1,49 @@
+{
+  "purpose": "GitHub Pages 静态部署；只存运行文件，换包=替换后推送",
+  "path": "/astra-v1/",
+  "product": "猫咪英雄·纸牌试炼（Astra V1）",
+  "sourceVersion": "b8835836033bf1cdd9ed (normal39)",
+  "sourceDir": "D:/000_mhy/猫咪英雄/Astra/V1/dist",
+  "files": {
+    "assets/bell-courtyard-BsCi0nHt.svg": {
+      "bytes": 5414,
+      "sha256": "b54268202b0e2fa29f86591f80ea4063cc886bc1262b7f392ca07791d37d992f"
+    },
+    "assets/boss-wind-Z3pBo2Ah.svg": {
+      "bytes": 4395,
+      "sha256": "08551ec9fac34c74671fb9c4e20cf31c0f52e152d495e990b728b29fbad44d93"
+    },
+    "assets/cat-black-CwncfPM3.svg": {
+      "bytes": 3429,
+      "sha256": "2b8f3b59925a9ab290b0f11b7190613cfc408ee6396170fda25aba0e07e4bb11"
+    },
+    "assets/cat-orange-DJj4s-pR.svg": {
+      "bytes": 3190,
+      "sha256": "27001ff18d222a9cb988db036e06bf996ef6cb100fc7a355b08f0741fb67659b"
+    },
+    "assets/cat-white-CcEivZHf.svg": {
+      "bytes": 3469,
+      "sha256": "fa43c1591e672fa4dd83fe742a211dc081d650e5ec3b11261147945d4bef31cd"
+    },
+    "assets/glyphs-DXnv_LhM.svg": {
+      "bytes": 3443,
+      "sha256": "68a9196d7a92bfb8fe74f6e24fb590cfbd8f83b9f5b30982afa42099f82e7d8f"
+    },
+    "assets/index-Cxizgp1p.js": {
+      "bytes": 91658,
+      "sha256": "110c1dd6e5fede1893c30aa58f5b047fee6aaf01e7b29f4e05be0d9ec65522fb"
+    },
+    "assets/index-DPh4sOSC.css": {
+      "bytes": 28422,
+      "sha256": "61b6c074ef67c549b9f0404af7d1226c832847c9ba22d76192361103f0b3a918"
+    },
+    "index.html": {
+      "bytes": 557,
+      "sha256": "c0f68dd3df4e0caa03ced2ff06668947357097aab26af2207a4188ac7441e0ac"
+    }
+  },
+  "totalBytes": 143977,
+  "deployedAt": "2026-12-23T01:44:54+08:00",
+  "publicUrl": "https://a7t7o.github.io/cat-hero-trial/astra-v1/",
+  "scopeNote": "部署只验证静态托管流程，不代表该候选规则/数值/体验验收通过"
+}

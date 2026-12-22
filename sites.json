@@ -1,0 +1,14 @@
+{
+  "sites": {
+    "astra-v1": {
+      "path": "/astra-v1/",
+      "url": "",
+      "product": "猫咪英雄·纸牌试炼（Astra V1）",
+      "version": "b8835836033bf1cdd9ed (normal39)",
+      "files": 9,
+      "totalBytes": 143977,
+      "deployedAt": "2026-12-23T01:44:54+08:00",
+      "sourceDir": "D:/000_mhy/猫咪英雄/Astra/V1/dist"
+    }
+  }
+}
