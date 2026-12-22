@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-labelledby="title desc">
+  <title id="title">栗盾 · 橘猫守护者</title>
+  <desc id="desc">原创矢量插画：一只橘色虎斑猫举着圆形木盾，眼神沉稳。</desc>
+  <defs>
+    <linearGradient id="oatFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6b36c"/>
+      <stop offset="1" stop-color="#df8a4d"/>
+    </linearGradient>
+    <linearGradient id="oShield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9cb58c"/>
+      <stop offset="1" stop-color="#5f7d68"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#2d2622" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tail -->
+    <path d="M126 142c30 6 42-16 30-37" fill="none" stroke="#2d2622" stroke-width="17"/>
+    <path d="M126 142c30 6 42-16 30-37" fill="none" stroke="#e49354" stroke-width="9"/>
+    <path d="M139 139l3-9M153 132l2-9M159 116l3-8" fill="none" stroke-width="3"/>
+    <!-- body -->
+    <path d="M68 139c-4-31 13-54 36-54 24 0 41 19 36 52-2 17-16 27-37 27-23 0-33-9-35-25z" fill="url(#oatFur)"/>
+    <path d="M84 138c1 12 8 16 22 16 13 0 21-5 23-16-7 6-15 8-23 8-9 0-16-2-22-8z" fill="#f9ddb7" stroke="none"/>
+    <!-- shield -->
+    <path d="M22 112c7-18 22-27 40-26l8 39c-9 16-28 23-45 15-8-4-9-17-3-28z" fill="url(#oShield)"/>
+    <path d="M33 116c4-10 12-16 22-17M37 128c7 4 15 5 22 3" fill="none" stroke="#d8e3c5" stroke-width="3"/>
+    <path d="M52 107l7-5M52 107l7 5M52 107h-8" fill="none" stroke="#f4ecd9" stroke-width="3"/>
+    <!-- left paw on shield -->
+    <path d="M67 131c-3 11-8 16-16 18-5 1-8-4-4-8l13-16z" fill="url(#oatFur)"/>
+    <!-- ears -->
+    <path d="M59 63L64 23l27 20z" fill="url(#oatFur)"/>
+    <path d="M133 63l-5-40-27 20z" fill="url(#oatFur)"/>
+    <path d="M66 52l2-17 12 9zM126 52l-2-17-12 9z" fill="#e98478" stroke="none"/>
+    <!-- head -->
+    <path d="M56 72c0-24 17-39 40-39s40 15 40 39c0 22-17 35-40 35S56 94 56 72z" fill="url(#oatFur)"/>
+    <!-- tabby marks -->
+    <path d="M88 37v12M102 36v13M76 42l7 10M114 42l-7 10" fill="none" stroke="#bb6537" stroke-width="5"/>
+    <path d="M62 70c5 2 9 2 13 0M130 70c-5 2-9 2-13 0" fill="none" stroke="#bb6537" stroke-width="4"/>
+    <!-- eyes -->
+    <path d="M73 76c4-5 9-5 13 0-4 5-9 5-13 0zM106 76c4-5 9-5 13 0-4 5-9 5-13 0z" fill="#2d2622" stroke="none"/>
+    <circle cx="78" cy="75" r="1.8" fill="#fff8e8" stroke="none"/>
+    <circle cx="112" cy="75" r="1.8" fill="#fff8e8" stroke="none"/>
+    <!-- muzzle -->
+    <ellipse cx="96" cy="91" rx="17" ry="12" fill="#fbe6c8" stroke="none"/>
+    <path d="M92 87l4 3 4-3" fill="none" stroke-width="3.5"/>
+    <path d="M96 90v5c-2 3-5 3-7 1M96 95c2 3 5 3 7 1" fill="none" stroke-width="3"/>
+    <path d="M72 90l-15-2M73 96l-14 4M120 90l15-2M119 96l14 4" fill="none" stroke-width="3"/>
+    <!-- collar & jade bell -->
+    <path d="M68 105c16 9 40 9 56 0" fill="none" stroke="#3f7d6a" stroke-width="8"/>
+    <circle cx="96" cy="114" r="7" fill="#e8c36a"/>
+    <path d="M92 114h8" fill="none" stroke-width="2.5"/>
+    <!-- right paw -->
+    <path d="M128 137c0 10 6 16 15 16 6 0 8-6 2-9l-8-10z" fill="url(#oatFur)"/>
+  </g>
+</svg>

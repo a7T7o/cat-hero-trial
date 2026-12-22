@@ -1,0 +1,12 @@
+{
+  "purpose": "GitHub Pages 静态部署仓库；仅存放某一次 Astra 候选的运行文件，换包=替换后推送",
+  "sourceBuildId": "astra-v2-03a3e0501ed437bdada3",
+  "sourceManifestHash": "85a9274b25b0d96ac1a14e186badba3152aaa3823e867e83ab2dda2419e05a27",
+  "sourceSha": "66a5e9fb22119649241b520bbcaa33a87d9058c18c94c3ea8311ea99a1f4d145",
+  "configVersion": "astra-base-v2",
+  "configSha": "70573cd984c8d937a922f850f67e2585f4054b4760a09e643edd0de482f10f62",
+  "distSha": "b031607dd439cb55876c3141c3196fbe6d1d00ce99178ee9bc81963ccda4cc0f",
+  "deployedAt": "2026-12-23",
+  "publicUrl": "https://a7t7o.github.io/cat-hero-trial/",
+  "scopeNote": "部署只验证静态托管流程，不代表该候选玩法/平衡/性能验收通过"
+}
