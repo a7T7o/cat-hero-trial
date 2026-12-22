@@ -17,6 +17,15 @@
       "deployedAt": "2026-12-23T01:17:00+08:00",
       "files": 4,
       "totalBytes": 254699
+    },
+    "astra-v2": {
+      "path": "/astra-v2/",
+      "url": "https://a7t7o.github.io/cat-hero-trial/astra-v2/",
+      "product": "猫咪英雄·风铃小队（Astra V2）",
+      "version": "03a3e0501ed437bdada3 (Astra V2)",
+      "files": 9,
+      "totalBytes": 157793,
+      "deployedAt": "2026-12-23T02:30:07+08:00"
     }
   }
 }

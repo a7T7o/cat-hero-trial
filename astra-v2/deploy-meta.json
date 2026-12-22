@@ -1,0 +1,47 @@
+{
+  "path": "/astra-v2/",
+  "product": "猫咪英雄·风铃小队（Astra V2）",
+  "sourceVersion": "03a3e0501ed437bdada3 (Astra V2)",
+  "files": {
+    "assets/bell-courtyard-BsCi0nHt.svg": {
+      "bytes": 5414,
+      "sha256": "b54268202b0e2fa29f86591f80ea4063cc886bc1262b7f392ca07791d37d992f"
+    },
+    "assets/boss-wind-Z3pBo2Ah.svg": {
+      "bytes": 4395,
+      "sha256": "08551ec9fac34c74671fb9c4e20cf31c0f52e152d495e990b728b29fbad44d93"
+    },
+    "assets/cat-black-CwncfPM3.svg": {
+      "bytes": 3429,
+      "sha256": "2b8f3b59925a9ab290b0f11b7190613cfc408ee6396170fda25aba0e07e4bb11"
+    },
+    "assets/cat-orange-DJj4s-pR.svg": {
+      "bytes": 3190,
+      "sha256": "27001ff18d222a9cb988db036e06bf996ef6cb100fc7a355b08f0741fb67659b"
+    },
+    "assets/cat-white-CcEivZHf.svg": {
+      "bytes": 3469,
+      "sha256": "fa43c1591e672fa4dd83fe742a211dc081d650e5ec3b11261147945d4bef31cd"
+    },
+    "assets/glyphs-DXnv_LhM.svg": {
+      "bytes": 3443,
+      "sha256": "68a9196d7a92bfb8fe74f6e24fb590cfbd8f83b9f5b30982afa42099f82e7d8f"
+    },
+    "assets/index-BT37EAAn.js": {
+      "bytes": 101558,
+      "sha256": "28706d8cfc1d4e5336c59a849c433db8a4bcc834683cbb6f330f4ec39705eaef"
+    },
+    "assets/index-tfaft5-B.css": {
+      "bytes": 32253,
+      "sha256": "c431cdece344ccd7299699540d9dd3ada267cfd135fe70691db4559a3c847537"
+    },
+    "index.html": {
+      "bytes": 642,
+      "sha256": "fe07d5383d36801216899c2f078e1457c316e0d5e9465ce599df7e18a90465df"
+    }
+  },
+  "totalBytes": 157793,
+  "deployedAt": "2026-12-23T02:30:07+08:00",
+  "publicUrl": "https://a7t7o.github.io/cat-hero-trial/astra-v2/",
+  "scopeNote": "部署只验证静态托管流程，不代表该候选规则/数值/体验验收通过"
+}
