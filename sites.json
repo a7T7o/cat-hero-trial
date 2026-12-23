@@ -125,10 +125,10 @@
       "path": "/ds-v3/",
       "url": "https://a7t7o.github.io/cat-hero-trial/ds-v3/",
       "product": "猫咪英雄·九命炉试炼（DS V3）",
-      "version": "v3.0.0-2.1.2-base-49968f78",
+      "version": "3.0.0 · 规则 2.1.2 (R06)",
       "files": 4,
       "totalBytes": 335230,
-      "deployedAt": "2026-12-23T19:06:45+08:00",
+      "deployedAt": "2026-12-23T19:08:41+08:00",
       "files_sha256": {
         "assets/index-D-t9sAVV.css": {
           "bytes": 150293,
