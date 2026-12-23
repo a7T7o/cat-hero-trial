@@ -125,18 +125,18 @@
       "path": "/ds-v3/",
       "url": "https://a7t7o.github.io/cat-hero-trial/ds-v3/",
       "product": "猫咪英雄·九命炉试炼（DS V3）",
-      "version": "2.1.1",
+      "version": "v3.0.0-2.1.2-base-49968f78",
       "files": 4,
-      "totalBytes": 335202,
-      "deployedAt": "2026-12-23T18:38:59+08:00",
+      "totalBytes": 335230,
+      "deployedAt": "2026-12-23T19:06:45+08:00",
       "files_sha256": {
-        "assets/index-B2BC6BWX.js": {
-          "bytes": 183678,
-          "sha256": "c83364dcc62555263c1f8c76b056d9e267b95ec5f45060430ac9789a8ef17796"
-        },
         "assets/index-D-t9sAVV.css": {
           "bytes": 150293,
           "sha256": "1616e39a306c40a4e9a79012920e49759d5bcf61d6da5d7a9e849261384d8f84"
+        },
+        "assets/index-Dv6mEFeY.js": {
+          "bytes": 183706,
+          "sha256": "0e54af33810f44a2f1fd0dfa08bdbf86adf8558289dd59a2a8b53d614b52ce65"
         },
         "favicon.svg": {
           "bytes": 512,
@@ -144,7 +144,7 @@
         },
         "index.html": {
           "bytes": 719,
-          "sha256": "e6df1f2fbeb72ea2575e8ddc7ae6d88f13165ce799653564381fa5b09bed93e5"
+          "sha256": "4b040dc327b950027dd5431752673aa23bd5a8c0c11e7efcd6b2423c3025af63"
         }
       }
     }
