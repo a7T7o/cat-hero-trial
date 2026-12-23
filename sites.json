@@ -50,19 +50,19 @@
     "__root__": {
       "path": "/",
       "url": "https://a7t7o.github.io/cat-hero-trial/",
-      "product": "猫咪英雄·九命炉试炼（DS）",
-      "version": "2.3.0",
-      "deployedAt": "2026-12-23T01:17:00+08:00",
+      "product": "猫咪英雄·九命炉试炼（DS V3）",
+      "version": "3.0.0 · 规则 2.1.2 (R06)",
       "files": 4,
-      "totalBytes": 254699,
+      "totalBytes": 335230,
+      "deployedAt": "2026-12-23T19:07:59+08:00",
       "files_sha256": {
-        "assets/index-BWy1_fQA.css": {
-          "bytes": 87022,
-          "sha256": "33dd3e4790bb99ca9eeda5c3543b66a2cf1983dc99d7d36907564fb54ccebf96"
+        "assets/index-D-t9sAVV.css": {
+          "bytes": 150293,
+          "sha256": "1616e39a306c40a4e9a79012920e49759d5bcf61d6da5d7a9e849261384d8f84"
         },
-        "assets/index-Cj6P5WiL.js": {
-          "bytes": 166446,
-          "sha256": "f85331e005b570d4e6e80916c0bc72955e46b9425c86ac1710b61dac459ba253"
+        "assets/index-Dv6mEFeY.js": {
+          "bytes": 183706,
+          "sha256": "0e54af33810f44a2f1fd0dfa08bdbf86adf8558289dd59a2a8b53d614b52ce65"
         },
         "favicon.svg": {
           "bytes": 512,
@@ -70,7 +70,7 @@
         },
         "index.html": {
           "bytes": 719,
-          "sha256": "d64b2928e319ea33475a20f4411525b1da71d130a1e5b51eaca195c8c94b26ab"
+          "sha256": "4b040dc327b950027dd5431752673aa23bd5a8c0c11e7efcd6b2423c3025af63"
         }
       }
     },
